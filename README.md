@@ -1,3 +1,3 @@
-# Введение в Lean
+# youngebra - мини Lean
 
-Начала линейной алгебры в `linalg.lean`.
+
